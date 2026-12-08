@@ -1,0 +1,28 @@
+:root{color-scheme:dark;--bg:#030712;--card:#0a1226;--line:#16306b;--blue:#3b82f6;--cyan:#38bdf8;--text:#e6edff;--mute:#8a9bc4;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1000px 500px at 50% -10%,#0b2a6b55,transparent),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.7rem;margin:0;color:var(--cyan)}
+.sub{color:var(--mute);margin:6px 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px;box-shadow:0 0 24px #1d4ed822}
+label{font-size:.85rem;color:var(--mute);display:block;margin-bottom:6px}
+input,textarea{width:100%;background:#050b1c;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+textarea{min-height:170px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button{cursor:pointer;border:1px solid var(--line);background:#0c1a3d;color:var(--text);border-radius:10px;padding:10px 16px;font:inherit}
+button:hover{border-color:var(--blue)}
+button.primary{background:linear-gradient(135deg,#1d4ed8,#0ea5e9);border:0;font-weight:600}
+button:disabled{opacity:.5;cursor:wait}
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.gauge{width:130px;height:130px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c,#3b82f6) calc(var(--p,0)*1%),#0e1b3d 0)}
+.gauge div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center}
+.gauge b{font-size:1.9rem;display:block}
+.gauge small{color:var(--mute)}
+.verdict{font-size:1.4rem;font-weight:700}
+ul{padding-left:0;list-style:none;margin:8px 0 0}
+li{padding:8px 10px;border-left:3px solid var(--blue);background:#07102a;margin-bottom:6px;border-radius:6px;font-size:.92rem}
+li.hi{border-color:var(--bad)}li.md{border-color:var(--warn)}
+h2{font-size:1rem;margin:0 0 6px;color:var(--cyan)}
+.muted{color:var(--mute);font-size:.9rem}
+.hide{display:none}

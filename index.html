@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PhishGuard AI - Phishing Mail Detector</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🛡️ PhishGuard AI</h1>
+  <p class="sub">Paste a suspicious email. Rule-based engine + AI analysis tell you if it is phishing.</p>
+
+  <div class="card">
+    <label for="from">Sender (optional)</label>
+    <input id="from" placeholder="e.g. support@paypa1-secure.com">
+    <label for="subj" style="margin-top:12px">Subject (optional)</label>
+    <input id="subj" placeholder="e.g. Your account will be suspended!">
+    <label for="body" style="margin-top:12px">Email body</label>
+    <textarea id="body" placeholder="Paste the email content here..."></textarea>
+    <div class="row">
+      <button class="primary" id="go">Analyze Email</button>
+      <button id="s1">Try phishing sample</button>
+      <button id="s2">Try safe sample</button>
+      <button id="clr">Clear</button>
+    </div>
+  </div>
+
+  <div id="out" class="hide">
+    <div class="card">
+      <div class="score">
+        <div class="gauge" id="gauge"><div><span><b id="pct">0</b><small>risk</small></span></div></div>
+        <div>
+          <div class="verdict" id="verdict"></div>
+          <div class="muted" id="vsub"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card"><h2>Rule-based indicators</h2><ul id="flags"></ul></div>
+    <div class="card"><h2>AI analysis</h2><div id="ai" class="muted">Running…</div></div>
+  </div>
+  <p class="muted">Tip: never click links or open attachments in emails you suspect. This tool gives guidance, not a guarantee.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
